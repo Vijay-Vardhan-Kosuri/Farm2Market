@@ -1,0 +1,61 @@
+INDIAN_STATES = [
+    ('AP', 'Andhra Pradesh'),
+    ('AR', 'Arunachal Pradesh'),
+    ('AS', 'Assam'),
+    ('BR', 'Bihar'),
+    ('CG', 'Chhattisgarh'),
+    ('GA', 'Goa'),
+    ('GJ', 'Gujarat'),
+    ('HR', 'Haryana'),
+    ('HP', 'Himachal Pradesh'),
+    ('JH', 'Jharkhand'),
+    ('KA', 'Karnataka'),
+    ('KL', 'Kerala'),
+    ('MP', 'Madhya Pradesh'),
+    ('MH', 'Maharashtra'),
+    ('MN', 'Manipur'),
+    ('ML', 'Meghalaya'),
+    ('MZ', 'Mizoram'),
+    ('NL', 'Nagaland'),
+    ('OD', 'Odisha'),
+    ('PB', 'Punjab'),
+    ('RJ', 'Rajasthan'),
+    ('SK', 'Sikkim'),
+    ('TN', 'Tamil Nadu'),
+    ('TS', 'Telangana'),
+    ('TR', 'Tripura'),
+    ('UP', 'Uttar Pradesh'),
+    ('UK', 'Uttarakhand'),
+    ('WB', 'West Bengal'),
+    ('DL', 'Delhi'),
+    ('JK', 'Jammu and Kashmir'),
+]
+
+MEASUREMENT_UNITS = [
+    ('kg', 'Kilogram'),
+    ('quintal', 'Quintal (100 kg)'),
+    ('tonne', 'Metric Tonne (1000 kg)'),
+    ('litre', 'Litre'),
+    ('piece', 'Piece'),
+    ('crate', 'Crate'),
+]
+
+QUALITY_GRADES = [
+    ('A_PLUS', 'Grade A+ (Export / Premium)'),
+    ('A', 'Grade A (First Quality)'),
+    ('B', 'Grade B (Standard Commercial)'),
+    ('C', 'Grade C (Processing / Economy)'),
+]
+
+DEFAULT_CATEGORIES = [
+    ('cereals-grains', 'Cereals and Grains', 'Rice, wheat, maize, millets, and staple food grains'),
+    ('pulses', 'Pulses', 'Tur dal, moong, chana, urad, and lentils'),
+    ('vegetables', 'Vegetables', 'Fresh tomatoes, onions, potatoes, and seasonal vegetables'),
+    ('fruits', 'Fruits', 'Mangoes, bananas, apples, citrus, and orchard produce'),
+    ('spices', 'Spices', 'Turmeric, red chillies, cumin, coriander, and black pepper'),
+    ('oilseeds', 'Oilseeds', 'Groundnuts, mustard, soybean, and sesame'),
+    ('plantation-crops', 'Plantation Crops', 'Tea, coffee, coconut, rubber, and arecanut'),
+    ('flowers', 'Flowers', 'Marigold, jasmine, rose, and commercial floriculture'),
+    ('dairy-produce', 'Dairy and Farm Produce', 'Raw milk, ghee, honey, jaggery, and farm eggs'),
+    ('other', 'Other Agricultural Products', 'Cotton, sugarcane, fodder, and allied produce'),
+]

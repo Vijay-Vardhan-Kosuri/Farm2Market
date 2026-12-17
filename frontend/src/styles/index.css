@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-beige-100 text-soil-900 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-forest-600 px-4 py-2 text-sm font-medium text-beige-50 hover:bg-forest-700 focus:outline-none focus:ring-2 focus:ring-forest-500 disabled:opacity-50 transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-beige-300 bg-beige-50 px-4 py-2 text-sm font-medium text-soil-900 hover:bg-beige-200 focus:outline-none focus:ring-2 focus:ring-olive-500 disabled:opacity-50 transition-colors;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-harvest-500 px-4 py-2 text-sm font-medium text-white hover:bg-harvest-600 focus:outline-none focus:ring-2 focus:ring-harvest-400 disabled:opacity-50 transition-colors;
+  }
+  .card {
+    @apply rounded-lg border border-beige-200 bg-beige-50 shadow-sm;
+  }
+  .input-field {
+    @apply w-full rounded-md border border-beige-300 bg-white px-3 py-2 text-sm text-soil-900 placeholder:text-soil-700/50 focus:border-forest-500 focus:outline-none focus:ring-1 focus:ring-forest-500;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .table-header {
+    @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-olive-600 bg-beige-100 border-b border-beige-200;
+  }
+  .table-cell {
+    @apply px-4 py-3 text-sm text-soil-900 border-b border-beige-200/70;
+  }
+}
